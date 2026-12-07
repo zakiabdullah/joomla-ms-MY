@@ -7,6 +7,11 @@ and the Joomla 6 package.
 
 ## [Unreleased]
 
+### Changed
+- Istilah teknikal yang masih dalam bahasa Inggeris kini diterjemah: *Output Buffering* →
+  **Penimbal Output** (Maklumat Sistem, sama seperti pemasang), *Script hashes* / *Style hashes* →
+  **Hash skrip** / **Hash gaya** (pemalam Sistem - HTTP Headers). Kedua-dua istilah direkodkan dalam GLOSSARY.md.
+
 ## [5.4.12v2] - 2026-12-07
 
 Packages: `ms-MY_joomla_lang_full_5.4.12v2.zip` 5.4.12.2 (Joomla 5.4.12) and
