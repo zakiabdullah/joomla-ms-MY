@@ -3,6 +3,22 @@
 	<changelog>
 		<element>pkg_ms-MY</element>
 		<type>package</type>
+		<version>5.4.12.1</version>
+		<change>
+			<item>Pakej disasarkan kepada Joomla 5.4.12 dan 6.2.2. Kedua-dua keluaran Joomla ini tidak mengubah sebarang rentetan bahasa, jadi terjemahan sama seperti 5.4.11v3 dan kekal 100% lengkap.</item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>pkg_ms-MY</element>
+		<type>package</type>
+		<version>6.2.2.1</version>
+		<change>
+			<item>Pakej disasarkan kepada Joomla 5.4.12 dan 6.2.2. Kedua-dua keluaran Joomla ini tidak mengubah sebarang rentetan bahasa, jadi terjemahan sama seperti 5.4.11v3 dan kekal 100% lengkap.</item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>pkg_ms-MY</element>
+		<type>package</type>
 		<version>5.4.11.3</version>
 		<fix>
 			<item>Kemas kini 5.4.11.2 / 6.2.1.2 sentiasa muncul semula selepas dipasang: pakej v2 di downloads.joomla.org mengandungi manifest bertanda 5.4.11.1 / 6.2.1.1. Pakej v3 mempunyai versi yang betul, jadi kemas kini berhenti selepas dipasang.</item>
