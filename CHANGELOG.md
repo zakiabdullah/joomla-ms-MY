@@ -7,6 +7,15 @@ and the Joomla 6 package.
 
 ## [Unreleased]
 
+## [5.4.12v1] - 2026-12-07
+
+Packages: `ms-MY_joomla_lang_full_5.4.12v1.zip` 5.4.12.1 (Joomla 5.4.12) and
+`ms-MY_joomla_lang_full_6.2.2v1.zip` 6.2.2.1 (Joomla 6.2.2).
+
+### Changed
+- Pakej disasarkan kepada Joomla 5.4.12 dan 6.2.2. Kedua-dua keluaran Joomla ini tidak mengubah
+  sebarang rentetan bahasa, jadi terjemahan sama seperti 5.4.11v3 dan kekal 100% lengkap.
+
 ## [5.4.11v3] - 2026-11-27
 
 Packages: `ms-MY_joomla_lang_full_5.4.11v3.zip` 5.4.11.3 (Joomla 5.4.11) and
