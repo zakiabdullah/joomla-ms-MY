@@ -7,6 +7,11 @@ and the Joomla 6 package.
 
 ## [Unreleased]
 
+## [5.4.12v2] - 2026-12-07
+
+Packages: `ms-MY_joomla_lang_full_5.4.12v2.zip` 5.4.12.2 (Joomla 5.4.12) and
+`ms-MY_joomla_lang_full_6.2.2v2.zip` 6.2.2.2 (Joomla 6.2.2).
+
 ### Added
 - Terjemahan awal untuk pemalam baharu Joomla 7.0, **Kelakuan - Keserasian Ke Belakang 7**
   (`plg_behaviour_compat7`). Liputan 100% berbanding `7.0-dev`.

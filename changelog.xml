@@ -3,6 +3,30 @@
 	<changelog>
 		<element>pkg_ms-MY</element>
 		<type>package</type>
+		<version>5.4.12.2</version>
+		<fix>
+			<item>Pakej Joomla 6: penerangan pemalam Kelakuan - Keserasian Ke Belakang 6 kini mengikut teks Joomla 6 (keserasian ke belakang dengan Joomla 5). Sebelum ini ia memaparkan teks Joomla 5, &quot;Pemalam ini hendaklah didayakan sebelum mengemas kini kepada Joomla 6.&quot;</item>
+			<item>Nama pemalam itu ialah &quot;… Ke Belakang 6&quot; seperti en-GB (sebelum ini &quot;6.0&quot;).</item>
+		</fix>
+		<addition>
+			<item>Terjemahan awal untuk pemalam baharu Joomla 7.0, Kelakuan - Keserasian Ke Belakang 7 (plg_behaviour_compat7). Liputan 100% berbanding 7.0-dev.</item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>pkg_ms-MY</element>
+		<type>package</type>
+		<version>6.2.2.2</version>
+		<fix>
+			<item>Pakej Joomla 6: penerangan pemalam Kelakuan - Keserasian Ke Belakang 6 kini mengikut teks Joomla 6 (keserasian ke belakang dengan Joomla 5). Sebelum ini ia memaparkan teks Joomla 5, &quot;Pemalam ini hendaklah didayakan sebelum mengemas kini kepada Joomla 6.&quot;</item>
+			<item>Nama pemalam itu ialah &quot;… Ke Belakang 6&quot; seperti en-GB (sebelum ini &quot;6.0&quot;).</item>
+		</fix>
+		<addition>
+			<item>Terjemahan awal untuk pemalam baharu Joomla 7.0, Kelakuan - Keserasian Ke Belakang 7 (plg_behaviour_compat7). Liputan 100% berbanding 7.0-dev.</item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>pkg_ms-MY</element>
+		<type>package</type>
 		<version>5.4.12.1</version>
 		<change>
 			<item>Pakej disasarkan kepada Joomla 5.4.12 dan 6.2.2. Kedua-dua keluaran Joomla ini tidak mengubah sebarang rentetan bahasa, jadi terjemahan sama seperti 5.4.11v3 dan kekal 100% lengkap.</item>
