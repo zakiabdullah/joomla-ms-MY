@@ -41,6 +41,10 @@ jobs:
           - branch: 6.3-dev
             target: j6
             badge: false
+          # Next major in development: there is no j7 target yet, so compare the j6 tree
+          - branch: 7.0-dev
+            target: j6
+            badge: false
 
     steps:
       - name: Checkout ms-MY repository

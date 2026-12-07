@@ -7,6 +7,13 @@ and the Joomla 6 package.
 
 ## [Unreleased]
 
+### Added
+- Terjemahan awal untuk pemalam baharu Joomla 7.0, **Kelakuan - Keserasian Ke Belakang 7**
+  (`plg_behaviour_compat7`). Liputan 100% berbanding `7.0-dev`.
+
+### Tooling
+- The weekly sync check also compares with `7.0-dev` (against the `j6` tree; not part of the badge).
+
 ## [5.4.12v1] - 2026-12-07
 
 Packages: `ms-MY_joomla_lang_full_5.4.12v1.zip` 5.4.12.1 (Joomla 5.4.12) and
