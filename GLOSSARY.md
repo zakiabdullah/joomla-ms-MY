@@ -39,6 +39,7 @@ Istilah yang dilarang dikuatkuasakan secara automatik oleh
 | Authenticator (app) | Aplikasi pengesah | |
 | Batch | Kelompok | |
 | Browser | Pelayar | |
+| Buffer | Penimbal | *Output Buffering*: *Penimbal Output* |
 | Cache | Cache | Tidak diterjemah |
 | Cancel | Batal | |
 | Category | Kategori | |
@@ -62,6 +63,7 @@ Istilah yang dilarang dikuatkuasakan secara automatik oleh
 | Field | Medan | Custom Fields: *Medan Tersuai* |
 | File | Fail | |
 | Folder | Folder | |
+| Hash (kriptografi) | Hash | Tidak diterjemah: *Hash skrip*, *Hash gaya* |
 | Header (HTTP) | Pengepala | Kekalkan *HTTP Headers* jika en-GB menyatakan *Do not translate* |
 | Help | Bantuan | |
 | Hits | Tontonan | Bukan *capaian* atau *jumlah dilihat* |
