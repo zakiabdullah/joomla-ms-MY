@@ -3,6 +3,22 @@
 	<changelog>
 		<element>pkg_ms-MY</element>
 		<type>package</type>
+		<version>5.4.12.3</version>
+		<change>
+			<item>Istilah teknikal yang masih dalam bahasa Inggeris kini diterjemah: Output Buffering → Penimbal Output (Maklumat Sistem, sama seperti pemasang), Script hashes / Style hashes → Hash skrip / Hash gaya (pemalam Sistem - HTTP Headers). Kedua-dua istilah direkodkan dalam GLOSSARY.md.</item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>pkg_ms-MY</element>
+		<type>package</type>
+		<version>6.2.2.3</version>
+		<change>
+			<item>Istilah teknikal yang masih dalam bahasa Inggeris kini diterjemah: Output Buffering → Penimbal Output (Maklumat Sistem, sama seperti pemasang), Script hashes / Style hashes → Hash skrip / Hash gaya (pemalam Sistem - HTTP Headers). Kedua-dua istilah direkodkan dalam GLOSSARY.md.</item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>pkg_ms-MY</element>
+		<type>package</type>
 		<version>5.4.12.2</version>
 		<fix>
 			<item>Pakej Joomla 6: penerangan pemalam Kelakuan - Keserasian Ke Belakang 6 kini mengikut teks Joomla 6 (keserasian ke belakang dengan Joomla 5). Sebelum ini ia memaparkan teks Joomla 5, &quot;Pemalam ini hendaklah didayakan sebelum mengemas kini kepada Joomla 6.&quot;</item>

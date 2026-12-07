@@ -5,13 +5,13 @@
     {
       "key": "j5",
       "joomlaMajor": 5,
-      "packageVersion": "5.4.12.2",
+      "packageVersion": "5.4.12.3",
       "enabled": true
     },
     {
       "key": "j6",
       "joomlaMajor": 6,
-      "packageVersion": "6.2.2.2",
+      "packageVersion": "6.2.2.3",
       "enabled": true
     }
   ]
