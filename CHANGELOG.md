@@ -11,6 +11,12 @@ and the Joomla 6 package.
 - Terjemahan awal untuk pemalam baharu Joomla 7.0, **Kelakuan - Keserasian Ke Belakang 7**
   (`plg_behaviour_compat7`). Liputan 100% berbanding `7.0-dev`.
 
+### Fixed
+- Pakej Joomla 6: penerangan pemalam **Kelakuan - Keserasian Ke Belakang 6** kini mengikut teks
+  Joomla 6 (keserasian ke belakang dengan Joomla 5). Sebelum ini ia memaparkan teks Joomla 5,
+  "Pemalam ini hendaklah didayakan sebelum mengemas kini kepada Joomla 6."
+- Nama pemalam itu ialah "… Ke Belakang 6" seperti en-GB (sebelum ini "6.0").
+
 ### Tooling
 - The weekly sync check also compares with `7.0-dev` (against the `j6` tree; not part of the badge).
 
