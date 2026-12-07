@@ -7,6 +7,11 @@ and the Joomla 6 package.
 
 ## [Unreleased]
 
+## [5.4.12v3] - 2026-12-07
+
+Packages: `ms-MY_joomla_lang_full_5.4.12v3.zip` 5.4.12.3 (Joomla 5.4.12) and
+`ms-MY_joomla_lang_full_6.2.2v3.zip` 6.2.2.3 (Joomla 6.2.2).
+
 ### Changed
 - Istilah teknikal yang masih dalam bahasa Inggeris kini diterjemah: *Output Buffering* →
   **Penimbal Output** (Maklumat Sistem, sama seperti pemasang), *Script hashes* / *Style hashes* →
