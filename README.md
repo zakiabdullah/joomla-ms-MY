@@ -24,8 +24,8 @@ Current enabled targets in `build/build.config.json`:
 
 | Target | Joomla Major | Package Version | Final Artifact |
 |---|---:|---:|---|
-| `j5` | 5 | 5.4.12.2 | `dist/ms-MY_joomla_lang_full_5.4.12v2.zip` |
-| `j6` | 6 | 6.2.2.2 | `dist/ms-MY_joomla_lang_full_6.2.2v2.zip` |
+| `j5` | 5 | 5.4.12.3 | `dist/ms-MY_joomla_lang_full_5.4.12v3.zip` |
+| `j6` | 6 | 6.2.2.3 | `dist/ms-MY_joomla_lang_full_6.2.2v3.zip` |
 
 One translation tree builds both packages. `j5` is the source branch; `j6` is
 generated from it with the Joomla 6 adjustments (`build/make-target-tree.php`).
